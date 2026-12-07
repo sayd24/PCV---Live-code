@@ -33,10 +33,10 @@ Repositori ini berisi tugas live code untuk mata kuliah Pengolahan Citra dan Vid
 <img src="Dokumentasi/3/3.sobel.png" width="45%"> <img src="Dokumentasi/3/3.unsharp.png" width="45%">
 
 ### Live Code 4: Konversi Model Warna
-<img src="Dokumentasi/4/4.asli.png" width="45%"> <img src="Dokumentasi/4/4.cmyk.png" width="45%">
+<img src="Dokumentasi/4/4.hasil.png" width="90%">
 
 ### Live Code 5: Operasi Morfologi Citra
-<img src="Dokumentasi/5/5.asli.png" width="45%"> <img src="Dokumentasi/5/5.biner.png" width="45%">
+<img src="Dokumentasi/5/5.hasil.png" width="90%">
 
 ---
 
